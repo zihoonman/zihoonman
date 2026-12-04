@@ -20,7 +20,7 @@ PNU × Upstage Document AI Challenge 2025 팀 프로젝트. PDF·PPT·이미지 
 ResNet, Transformer, GAN, Faster R-CNN 등 인공지능 논문을 다룬 스터디 활동입니다.
 
 - 확인된 활동: 스터디 멤버 등재 및 2024-11-28 저장소 커밋
-- [스터디 저장소](https://github.com/drmoon-1st/PNUAID_AI_PaperReview_Study)
+- [스터디 저장소](https://github.com/zihoonman/PNUAID_AI_PaperReview_Study)
 - [상세 활동 기록](https://github.com/zihoonman/DAIC--/blob/portfolio/documentation/projects/01-pnu-aid-paper-review.md)
 
 ## Activity Timeline
