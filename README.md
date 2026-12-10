@@ -1,88 +1,109 @@
-# 안녕하세요, 개발자 최지훈입니다 👋
+# 최지훈 | AI · Machine Learning · Data-driven Development
 
-부산대학교 정보컴퓨터공학부 인공지능전공에서 AI와 데이터 기반 문제 해결을 공부하고 있습니다. 머신러닝·딥러닝의 기초 실습부터 문서 AI 프로젝트, 의학교육 지원 서비스 개발까지 학습과 프로젝트 경험을 쌓고 있습니다.
+부산대학교 정보컴퓨터공학부 인공지능전공에서 인공지능과 데이터 기반 문제 해결을 공부하고 있습니다. 모델의 기본 원리를 이해하는 학습 활동부터 문서 AI 서비스 기획·개발, 의학교육 지원 플랫폼의 개발 환경 분석까지 경험을 확장하고 있습니다.
 
-- 관심 분야: **Machine Learning · Deep Learning · NLP · Computer Vision · Document AI**
-- GitHub: [@zihoonman](https://github.com/zihoonman)
+**관심 분야** · Machine Learning · Deep Learning · NLP · Computer Vision · Document AI  
+**GitHub** · [@zihoonman](https://github.com/zihoonman)
+
+---
 
 ## Featured Projects
 
-### PNU Medical Education Platform — 의학교육 지원 플랫폼 개발 참여
-부산대학교 의과대학 연구 프로젝트에서 기존 시스템의 코드 구조와 주요 실행 흐름을 파악하고, 개발 환경 재현 및 웹 서비스 고도화 작업을 준비하고 있습니다.
+### 01. ToTime — 문서 기반 일정 추출 및 업무 정리 서비스
+**PNU × Upstage Document AI Challenge 2025 | 팀 프로젝트**
 
-- 참여 영역: 개발 트랙, 코드베이스 분석, 로컬 실행·테스트 환경 학습
-- 기술(확인된 범위): Python, Uvicorn, pytest, GitHub
-- 상태: 기존 코드 이해 진행; 로컬 재현·데이터 가공·웹 환경 구축은 후속 작업
-- [프로젝트 포트폴리오](./projects/03-pnu-medical-education-platform.md)
+문서에 포함된 일정과 마감 정보를 구조화해 타임라인과 업무 워크시트로 연결하는 서비스를 기획·개발했습니다.
 
-### ToTime — 문서 기반 일정 추출 및 워크시트 자동화
-PNU × Upstage Document AI Challenge 2025 팀 프로젝트. 문서에서 일정·마감일 정보를 추출해 타임라인과 업무 워크시트로 정리하는 서비스를 목표로 했습니다.
+- **역할:** 팀 README에 팀장 및 모델 개발 담당으로 기재
+- **개인 기여:** 문제 정의, 서비스 설명, 핵심 기능, API 활용 방향과 처리 흐름에 관한 README 수정 커밋 11건
+- **기술:** Python, Upstage Document Parse API, Streamlit, pandas, Plotly
+- **활동 결과:** 대회 본선 진출(최종 6개 팀) 및 발표·피드백 참여 기록
+- **상세 내용:** [ToTime 프로젝트](./projects/06-totime-document-ai.md)
 
-- 팀 README에 기재된 역할: **팀장 / 모델 개발**
-- 확인 가능한 직접 기여: README 수정 커밋 11건 — 문제 정의, 서비스 설명, 주요 기능, API 활용 방향 및 처리 시나리오 문서화
-- 공개 코드에서 확인되는 기술: Upstage Document Parse API, Streamlit, Python, pandas, Plotly
-- 대회 본선 6팀 진출 및 발표·피드백 기록
-- [팀 원본 저장소](https://github.com/2024-PNU-SW-StudyGroup/DAIC-ToTime)
-- [개인 기여 및 기술 분석](https://github.com/zihoonman/DAIC--/blob/portfolio/research-based/projects/02-totime-document-ai.md)
+### 02. PNU Medical Education Platform — 의학교육 지원 플랫폼
+**부산대학교 의과대학 연구 프로젝트 | 진행 중**
 
-### PNU AID — AI 논문 리딩·리뷰 스터디
-ResNet, Transformer, DenseNet, GAN, Faster R-CNN, SupCon-MPL-DP 등 인공지능 논문을 함께 읽고 모델 구조와 핵심 아이디어를 학습했습니다.
+기존 의학교육 지원 시스템의 코드 구조와 문항 생성 흐름을 파악하고, 로컬 개발·테스트 환경을 재현해 서비스 개선 기반을 마련하는 프로젝트입니다.
 
-- 개인 Notion 포트폴리오에 기록된 활동 기간: 2024.09–11
-- DenseNet의 Dense Block, Feature Reuse, Growth Rate, Transition Layer 등을 별도 정리
-- [스터디 저장소](https://github.com/zihoonman/PNUAID_AI_PaperReview_Study)
-- [논문 리뷰 활동 상세](./projects/02-ai-paper-review.md)
+- **참여 영역:** 개발 트랙, 코드베이스 및 실행 흐름 분석
+- **확인된 환경:** Python, Uvicorn, pytest, GitHub
+- **진행 방향:** 로컬 실행·테스트, 데이터 가공 범위 검토, 웹 서비스 개발 환경 정비
+- **공개 범위:** 비공개 팀 저장소와 교육·의료 관련 내부 데이터는 공개하지 않습니다.
+- **상세 내용:** [의학교육 지원 플랫폼](./projects/03-pnu-medical-education-platform.md)
 
-### TensorFlow ML/DL Study — 자연어 처리 및 컴퓨터 비전 실습
-TensorFlow/Keras를 이용해 빈정거림 감지 자연어 처리 모델의 학습 흐름과 CNN 기반 이미지 분류를 공부했습니다.
+### 03. PNU AID — AI 논문 리딩·리뷰 스터디
+**2024년 하반기 중심 활동**
 
-- NLP: 토큰화, 임베딩, 문장 분류, 모델 구조 및 학습 최적화
-- Computer Vision: Fashion-MNIST, Horse-or-Human, CNN, 이미지 정규화 및 검증 데이터
-- [학습 및 실습 기록](./projects/01-ml-dl-learning.md)
+ResNet, Transformer, DenseNet, GAN, Faster R-CNN 등 주요 인공지능 논문을 함께 읽고 모델 구조와 핵심 아이디어를 정리했습니다.
 
-### 2024 CSE·AI 아이디어톤 — 행키(HANGKey)
-팀 낭만정컴에서 좋은 대화법을 반복 학습하는 서비스 아이디어를 기획하고 발표했습니다.
+- **개인 학습:** DenseNet의 Dense Block, Feature Reuse, Growth Rate, Transition Layer와 ResNet의 연결 구조 비교
+- **관심 주제:** Deep Learning, Computer Vision, NLP, Object Detection, Generative Models
+- **저장소:** [PNU AID Paper Review Study](https://github.com/zihoonman/PNUAID_AI_PaperReview_Study)
+- **상세 내용:** [논문 리딩·리뷰 활동](./projects/02-ai-paper-review.md)
 
-- 전문가 기반 문장 학습, 음성 인식 연습, AI 대화 시뮬레이션 구상
-- 데이터 증강과 LLM 기반 대화 코칭 활용 방안 제안
-- 발표 자료와 발표 원고에서 발표자 역할 확인
-- [아이디어톤 및 서비스 기획 상세](./projects/04-ideathon-and-idea-archive.md)
+### 04. TensorFlow ML/DL — NLP 및 Computer Vision 실습
+**2024년 3월–6월**
 
-## Additional Learning & Activities
+TensorFlow와 Keras를 이용해 자연어 처리와 이미지 분류의 기본적인 데이터 처리·모델 학습 과정을 실습했습니다.
 
-- **Titanic ML Study (2024.09–12):** Kaggle 생존자 예측 과제의 데이터 전처리와 모델 학습을 공부. 개인 Notion 포트폴리오 기록상 정확도 78.229%, 상위 10%로 기재되어 있으며 제출 기록은 추가 확인 필요.
-- **2025 Data Creator Camp (2025.08–10):** K-ICT 빅데이터센터 주최 교육 이수 기록.
-- **2024 PNU 지옥캠프:** 2024.05.16 활동 항목이 개인 포트폴리오에 기록되어 있으나 상세 성과는 미기재.
-- **Unix/Linux & Git:** Ubuntu 환경, Git 기본 명령어, GitHub 원격 저장소 연결 학습.
-- **AI/Data Science Coursework:** 2024.03–2025.07, 3개 학기 학습 기록.
+- **NLP:** 토큰화, 임베딩, 빈정거림 문장 분류, 모델 구조 및 과적합 완화
+- **Computer Vision:** Fashion-MNIST, Horse-or-Human, CNN, 이미지 정규화와 검증 데이터
+- **상세 내용:** [머신러닝·딥러닝 학습 및 실습](./projects/01-ml-dl-learning.md)
 
-[전공 학습 및 소프트웨어 기초 역량](./projects/05-coursework-and-foundations.md)
+### 05. HANGKey(행키) — 좋은 대화법 학습 서비스 기획
+**2024 CSE·AI 아이디어톤 | 팀 낭만정컴**
 
-## Technical Skills & Topics
+좋은 대화 예시를 읽고 말하며 연습하는 대화법 학습 서비스를 기획하고, 팀 발표를 담당했습니다.
 
-| Area | Topics |
+- 전문가가 선정한 예시 문장과 주제별 학습 코스
+- 음성 인식 기반 따라 말하기 및 AI 대화 코칭 구상
+- 동의어 치환, 패러프레이징, 마스킹 등 언어 데이터 증강 아이디어
+- **상세 내용:** [아이디어톤 및 서비스 기획](./projects/04-ideathon-and-idea-archive.md)
+
+---
+
+## Additional Experience
+
+- **Titanic ML Study (2024.09–12):** Kaggle Titanic 생존자 예측 과제를 통해 데이터 전처리와 분류 모델 학습을 실습했습니다.[1]
+- **Data Creator Camp (2025.08–10):** K-ICT 빅데이터센터 주최 교육 이수 기록이 있습니다.[2]
+- **PNU 지옥캠프 (2024.05):** 개인 포트폴리오에 활동 기록이 있습니다.[3]
+- **Unix/Linux & Git:** Ubuntu 환경에서 디렉터리·파일 탐색, Git 기본 설정, 원격 저장소 복제와 GitHub 연동을 학습했습니다.
+- **전공 기초 및 AI/Data Science 교과:** 2024년 3월–2025년 7월 동안 3개 학기의 학습 기록을 정리했습니다.
+
+자세한 내용은 [전공 학습 및 소프트웨어 기초 역량](./projects/05-coursework-and-foundations.md)을 참고해 주세요.
+
+## Technical Skills
+
+| 분야 | 학습·활용 기술 |
 |---|---|
-| Languages & Tools | Python, NumPy, pandas, Git, GitHub, Linux |
-| ML/DL | Supervised Learning, Classification, Neural Networks, Model Evaluation |
+| Programming & Data | Python, NumPy, pandas |
+| ML/DL | TensorFlow, Keras, Classification, Neural Networks, Model Evaluation |
 | NLP | Tokenization, Embedding, Text Classification, Data Augmentation |
 | Computer Vision | CNN, Convolution, Pooling, Image Classification |
-| AI Platforms | TensorFlow, Keras, Google Colab, Upstage Document Parse API |
-| Application | Streamlit, Plotly, Uvicorn, pytest |
+| Document AI | Upstage Document Parse API |
+| Application & Visualization | Streamlit, Plotly |
+| Development Environment | Linux, Git, GitHub, Uvicorn, pytest, Google Colab |
+
+> 기술 목록은 프로젝트 및 학습 기록에 등장하는 항목을 기준으로 작성했습니다. 각 기술의 숙련도나 상용 서비스 운영 경험을 의미하지는 않습니다.
 
 ## Activity Timeline
 
-| Period | Activity |
+| 기간 | 활동 |
 |---|---|
-| 2024.03–06 | TensorFlow ML/DL study: NLP sarcasm detection learning and presentation |
-| 2024.04–05 | TensorFlow computer vision practice: Fashion-MNIST, Horse-or-Human |
-| 2024.05 | 2024 PNU 지옥캠프 activity record |
-| 2024.09–12 | Titanic machine learning study |
-| 2024.09–11 | PNU AID AI paper reading/review study |
-| 2024.12 | CSE·AI Idea-thon — HANGKey service planning and presentation |
-| 2025.05 | PNU × Upstage Document AI Challenge — ToTime |
-| 2025.08–10 | Data Creator Camp education |
-| 2026.12–2027.01 | PNU Medical Education Platform development project (ongoing) |
+| 2024.03–06 | TensorFlow ML/DL 스터디: NLP 및 이미지 분류 실습 |
+| 2024.04–05 | Fashion-MNIST, Horse-or-Human 컴퓨터 비전 실습 |
+| 2024.05 | PNU 지옥캠프 활동 기록 |
+| 2024.09–12 | Titanic 머신러닝 스터디 |
+| 2024.09–2025.03 | PNU AID 논문 리딩 및 DenseNet 개인 정리 |
+| 2024.12 | CSE·AI 아이디어톤: HANGKey 서비스 기획 및 발표 |
+| 2025.05 | PNU × Upstage Document AI Challenge: ToTime |
+| 2025.08–10 | Data Creator Camp 교육 |
+| 2026.12–현재 | PNU Medical Education Platform 개발 참여 |
 
-## Portfolio Notes
+## Notes & Footnotes
 
-각 프로젝트에서 팀 전체의 목표·기능, 공개 코드에서 확인되는 구현, 개인의 직접 기여를 구분해 기록합니다. 아이디어 기획은 구현 완료 프로젝트로 표현하지 않으며, 검증되지 않은 성과는 추가 확인이 필요하다고 표시합니다. 진행 중인 의학교육 프로젝트의 내부 코드, 시험 자료, 문항·정답 데이터, 의료·개인정보 및 서버 정보는 공개하지 않습니다.
+이 포트폴리오는 학습 기록, 프로젝트 문서, 공개 저장소 및 발표 자료를 바탕으로 구성했습니다. 팀 프로젝트의 전체 결과와 개인의 직접 기여를 구분하며, 아이디어 기획을 구현·출시 실적으로 표현하지 않습니다. 진행 중인 의학교육 프로젝트의 내부 코드, 시험 자료, 문항·정답 데이터, 개인정보 및 서버 정보는 공개하지 않습니다.
+
+1. 개인 Notion 포트폴리오에는 정확도 78.229% 및 도전자 상위 10%로 기록되어 있습니다. Kaggle 제출 이력·리더보드 스냅샷은 별도 확인 전이므로 공식 수상·순위로 해석하지 않습니다.
+2. 교육 이수 기간과 주최 정보는 개인 포트폴리오 기록 기준입니다. 세부 커리큘럼, 프로젝트 및 수료 확인 자료는 추가 확인이 필요합니다.
+3. PNU 지옥캠프는 활동 일자만 기록되어 있어 구체적인 역할·산출물·성과는 확인 후 보완해야 합니다.
