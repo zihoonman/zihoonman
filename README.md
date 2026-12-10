@@ -4,9 +4,16 @@
 
 - 관심 분야: **Document AI · NLP · Deep Learning · Computer Vision**
 - GitHub: [@zihoonman](https://github.com/zihoonman)
-- 포트폴리오 저장소: [프로젝트 문서 모음](https://github.com/zihoonman/DAIC--/tree/portfolio/research-based)
 
 ## Featured Projects
+
+### PNU Medical Education Platform — 의학교육 지원 플랫폼 개발 참여
+부산대학교 의과대학 연구 프로젝트에서 기존 시스템의 코드 구조와 주요 실행 흐름을 파악하고, 개발 환경 재현 및 웹 서비스 고도화 작업을 준비하고 있습니다.
+
+- 참여 영역: 개발, 코드베이스 분석, 로컬 실행·테스트 환경 학습
+- 기술(확인된 범위): Python, Uvicorn, pytest, GitHub
+- 현재 상태: 기존 코드 이해 진행; 로컬 재현·데이터 가공·웹 환경 구축은 후속 작업
+- [프로젝트 포트폴리오](./projects/03-pnu-medical-education-platform.md)
 
 ### ToTime — 문서 기반 일정 추출 및 워크시트 자동화
 PNU × Upstage Document AI Challenge 2025 팀 프로젝트. 문서에서 일정·마감일 정보를 추출해 타임라인과 업무 워크시트로 정리하는 서비스를 목표로 했습니다.
@@ -30,6 +37,7 @@ ResNet, Transformer, GAN, Faster R-CNN 등 인공지능 논문을 다룬 스터�
 |---|---|
 | 2024.11 | PNU AID 인공지능 논문 리딩·리뷰 스터디 활동 및 GitHub 커밋 |
 | 2025.05 | PNU × Upstage Document AI Challenge — ToTime 팀 프로젝트 |
+| 2026.12–2027.01 | 부산대학교 의과대학 의학교육 지원 플랫폼 개발 프로젝트 (진행 중) |
 
 ## Technical Interests
 
@@ -37,7 +45,8 @@ ResNet, Transformer, GAN, Faster R-CNN 등 인공지능 논문을 다룬 스터�
 - Embedding-based semantic representation
 - Natural Language Processing
 - Deep Learning and Computer Vision
+- Reliable web application development and data processing
 
 ---
 
-<sub>프로젝트의 전체 기능 설명과 공개 코드에서 확인되는 구현, 개인 계정의 직접 기여를 구분해 작성했습니다. 확인되지 않은 코드 기여나 성과는 임의로 주장하지 않습니다.</sub>
+<sub>프로젝트의 전체 기능 설명과 공개 코드에서 확인되는 구현, 개인 계정의 직접 기여를 구분해 작성했습니다. 확인되지 않은 코드 기여나 성과는 임의로 주장하지 않습니다. 진행 중인 프로젝트의 내부 코드·시험 자료·의료 및 개인정보는 공개하지 않습니다.</sub>
